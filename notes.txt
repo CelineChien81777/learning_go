@@ -1,1 +1,26 @@
+Capital name = Public
+Lower case = Private to package
 
+##
+Go has no warning, everything is error:
+- unused local variables or unused imports are compile errors
+
+##
+The only loop is for
+
+## Slice
+Slice is a reference to part of an array
+1. data pointer
+2. len
+3. capacity
+Can have a slice of float64 -> []float64
+Can have a slice of Person struct -> []Person
+Can slice an array by normal python syntax [:1], and it returns a new slice
+
+Append -> use append() to add a single element to the slice and returns a new slice. 
+If the capacity is full, it allocate a new array of double size and copy the elements over.
+
+## Maps
+unordered hash table mapping keys to values (dict)
+- map[string]int = map of string keys to int values
+- data type gives: get, set, delete, existence test, and iteration.
